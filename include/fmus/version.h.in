@@ -1,0 +1,14 @@
+#pragma once
+
+#define FMUS_VERSION_MAJOR @PROJECT_VERSION_MAJOR@
+#define FMUS_VERSION_MINOR @PROJECT_VERSION_MINOR@
+#define FMUS_VERSION_PATCH @PROJECT_VERSION_PATCH@
+#define FMUS_VERSION "@PROJECT_VERSION@"
+#define FMUS_VERSION_STRING "@PROJECT_VERSION@"
+
+namespace fmus {
+inline constexpr int version_major = FMUS_VERSION_MAJOR;
+inline constexpr int version_minor = FMUS_VERSION_MINOR;
+inline constexpr int version_patch = FMUS_VERSION_PATCH;
+inline constexpr const char* version = FMUS_VERSION;
+} 
